@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-header {
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* height: 100px; */
+}
+.wrapper-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1560px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
